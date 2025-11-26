@@ -1,0 +1,117 @@
+<!--
+Section: Web Development I
+Project: Personal Portfolio Website
+Page: index.html
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+    <!-- Accessibility -->
+    <a href="#maincontent">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header>
+        <h1>My Portfolio Website</h1>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="maincontent">
+
+        <!-- HERO SECTION -->
+        <section id="hero">
+            <h2>Welcome!</h2>
+            <p>Hello! This is my personal portfolio page created using semantic HTML.</p>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="image.jpeg" alt="My Profile Photo" width="150">
+            <p>
+                My name is _______. I am a student learning Web Development.
+                I enjoy coding, creating websites, and building projects that solve real problems.
+            </p>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <ul>
+                <li>Weather App – Simple app to show live weather updates.</li>
+                <li>Calculator – A functional calculator made using JavaScript.</li>
+                <li>Portfolio Website – My personal one-page website.</li>
+            </ul>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <table border="1" cellpadding="5">
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>Intermediate</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required placeholder="Enter your name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required placeholder="Enter your email"><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" required placeholder="Write your message"></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
